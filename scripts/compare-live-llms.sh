@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compare live propose edge: MiniMax-M3 vs deepseek-v4-flash.
+# Compare live propose edge: MiniMax-M4 vs deepseek-v4-flash.
 #
 # Uses curl (scripts/live-chat.sh) for HTTPS to avoid Aura host residual H4
 # (aura-llm-call recursion after heavy module load). Probe then schema-gates
@@ -53,12 +53,12 @@ run_one() {
   echo
 }
 
-run_one "minimax-m3" "$ROOT/scripts/env-minimax.sh"
+run_one "minimax-m4" "$ROOT/scripts/env-minimax.sh"
 run_one "deepseek-v4-flash" "$ROOT/scripts/env-deepseek.sh"
 
 echo "======== comparison summary ========"
 printf "%-22s | %-12s | %-10s | %s\n" "provider" "result" "chat_ms" "detail"
-for name in minimax-m3 deepseek-v4-flash; do
+for name in minimax-m4 deepseek-v4-flash; do
   log="/tmp/prom-live-${name}.log"
   res=$(rg -o "RESULT (pass_soft|pass|fail)[^\n]*" "$log" | tail -1 || echo "RESULT missing")
   # compact

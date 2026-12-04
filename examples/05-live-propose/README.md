@@ -5,7 +5,7 @@
 | | |
 |--|--|
 | **Axes** | A · B · D · E · F |
-| **Providers** | MiniMax-M3 (`~/code/keys/minimax`) · deepseek-v4-flash (`~/code/keys/deepseek`) |
+| **Providers** | MiniMax-M4 (`~/code/keys/minimax`) · deepseek-v4-flash (`~/code/keys/deepseek`) |
 | **Core \(E\)** | 0 |
 | **Edge \(E\)** | ≥1 (HTTPS via curl harness) |
 
