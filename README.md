@@ -184,7 +184,7 @@ Apache License 2.0 (same as Aura, Aether, Hephaestus)
 ./scripts/check-structure.sh
 ./scripts/run-all.sh                 # offline 01–04, 06–08
 ./scripts/overnight-scale.sh         # soak ladder
-./scripts/compare-live-llms.sh       # MiniMax-M3 + deepseek-v4-flash
+./scripts/compare-live-llms.sh       # MiniMax-M4 + deepseek-v4-flash
 ```
 
 Prometheus continues Aura Unify’s constructive measurement program after Aether’s agent-loop and Hephaestus’ performance denseness results — pressure-testing the same basis on the large-scale continuous AST mutation + incremental compilation subspace.

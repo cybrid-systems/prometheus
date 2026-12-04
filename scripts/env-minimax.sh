@@ -26,7 +26,7 @@ unset _raw
 
 # Force provider defaults (do not inherit a previous provider's MODEL/BASE).
 export LLM_BASE_URL="https://api.minimaxi.com/v1"
-export LLM_MODEL="MiniMax-M3"
+export LLM_MODEL="MiniMax-M4"
 export PROMETHEUS_LLM_PROPOSE=live
 export PROMETHEUS_LLM_PROVIDER=minimax
 

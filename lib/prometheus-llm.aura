@@ -253,7 +253,7 @@
                          (if (string? source) source "wire"))))))
             (else (loop (cdr xs)))))))))
 
-; Live chat with max_tokens headroom for reasoning models (MiniMax-M3 / DS-v4).
+; Live chat with max_tokens headroom for reasoning models (MiniMax-M4 / DS-v4).
 ; Returns hash: ok content error raw_len elapsed_ms model
 ; std/llm is required at module top (aura-llm-call / json-encode / llm:parse-response).
 (define (prom:llm-chat-live system-prompt user-prompt)
